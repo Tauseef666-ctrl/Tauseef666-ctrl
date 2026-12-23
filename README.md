@@ -59,18 +59,23 @@
 
 ## Projects
 
-- **🪐 Space Research Platform** — 3D solar system, exoplanets & NASA data — `TypeScript · Three.js` — [repo](https://github.com/Tauseef666-ctrl/PLANET-RESEARCH) · [live](https://planet-research.vercel.app)
+- **🪐 Space Research Platform** — interactive 3D solar system, exoplanets & NASA mission explorer — `TypeScript · Three.js` — [repo](https://github.com/Tauseef666-ctrl/PLANET-RESEARCH) · [live](https://planet-research.vercel.app)
 - **🌙 Luna AI** — offline-first AI voice assistant for Windows — `Python · Tauri · Ollama` — [repo](https://github.com/Tauseef666-ctrl/luna-ai)
-- **🛡️ CyberSec Hub** — 7 tracks · 39 lessons · sandboxed terminal — `Android · Java` — [repo](https://github.com/Tauseef666-ctrl/cybersec-hub)
-- **🐍 Python Learn App** — 23 chapters · real code execution in-browser — `React · Pyodide` — [repo](https://github.com/Tauseef666-ctrl/python-learn-app)
-- **📚 T2S Study Together** — group study · quizzes · AI chat · focus timer — `React Native` — [repo](https://github.com/Tauseef666-ctrl/T2S)
+- **🛡️ CyberSec Hub** — 25 sections · 200 quiz questions · hands-on terminal — [repo](https://github.com/Tauseef666-ctrl/cybersec-hub) · [live](https://cybersec-hub-website.netlify.app)
+- **🐍 PyQuest** — 24 chapters · in-browser Python execution via Pyodide — `TypeScript · Pyodide` — [repo](https://github.com/Tauseef666-ctrl/pyquest) · [live](https://tauseef666-ctrl.github.io/pyquest/)
+- **⏱️ Chrono Study** — Android landscape clock, focus timer, planner & analytics — `Kotlin · Jetpack Compose` — [repo](https://github.com/Tauseef666-ctrl/Chrono-study)
+- **🎯 EduPath AI** — adaptive, explainable learning-path agent — `Next.js 16 · TypeScript` — [repo](https://github.com/Tauseef666-ctrl/edupath-ai) · [live](https://edupath-ai-alpha.vercel.app)
+- **📖 Noorul-Quran** — read · listen · reflect · full Quran reader for web & Android — `React · Vite · Capacitor` — [repo](https://github.com/Tauseef666-ctrl/Noorul-Quran) · [live](https://noorul-quran-iota.vercel.app)
+- **📚 B.Sc. Companion** — mobile-first B.Sc. study companion — `Next.js · Tailwind CSS` — [repo](https://github.com/Tauseef666-ctrl/bsc-companion) · [live](https://bsc-pi.vercel.app)
+- **📝 CAT Command** — local-first CAT prep: notes, practice, PYQs, mock tests & spaced revision — `Next.js · TypeScript` — [repo](https://github.com/Tauseef666-ctrl/CAT-PREP) · [live](https://cat-prep-liard.vercel.app)
+- **🎓 BTEUP CSE Hub** — 2nd-year lateral study companion · syllabus-mapped — `React · Vite · Tailwind CSS` — [repo](https://github.com/Tauseef666-ctrl/2nd-year-lateral) · [live](https://2nd-year-lateral.vercel.app)
+- **🛡️ Cyber Journey** — 90-day cybersecurity field manual: lessons, labs & progress tracker — [repo](https://github.com/Tauseef666-ctrl/cyber-journey) · [live](https://tauseef666-ctrl.github.io/cyber-journey/)
+- **🧰 DevFlow AI** — release-readiness & maintenance workflow assistant — `Node.js · React` — [repo](https://github.com/Tauseef666-ctrl/ibm-bob-devflow) · [live](https://ibm-bob-devflow-tauseef666-ctrls-projects.vercel.app)
+- **💻 TermAgent** — terminal-first coding agent for Node.js, Termux & ARMv7 Android — [repo](https://github.com/Tauseef666-ctrl/termagent) · [live](https://tauseef666-ctrl.github.io/termagent/)
+- **🗺️ 90 Days of Full Stack** — full-stack curriculum: daily lessons, projects, cheatsheets & interview prep — [repo](https://github.com/Tauseef666-ctrl/90-days-of-full-stack-developer) · [live](https://tauseef666-ctrl.github.io/90-days-of-full-stack-developer/)
 - **⚡ Evolve** — gamified todo app · XP, levels & streaks — `Kotlin` — [repo](https://github.com/Tauseef666-ctrl/evolve)
 - **⌨️ RopeTyper** — typing game · WPM & accuracy challenges — `Java` — [repo](https://github.com/Tauseef666-ctrl/ropetyper)
-- **📖 Noorul-Quran** — read · listen · reflect · full Quran reader for web & Android — `React · Vite · Capacitor` — [repo](https://github.com/Tauseef666-ctrl/Noorul-Quran) · [live](https://noorul-quran-iota.vercel.app)
-- **📚 B.Sc. Companion** — mobile-first B.Sc. study companion — `Next.js 16 · Tailwind CSS v4` — [repo](https://github.com/Tauseef666-ctrl/bsc-companion) · [live](https://bsc-pi.vercel.app)
-- **📝 CAT Command** — adaptive CAT prep that tells you what to do next — `Next.js · TypeScript` — [repo](https://github.com/Tauseef666-ctrl/CAT-PREP) · [live](https://cat-prep-omega.vercel.app)
-- **🎓 BTEUP CSE Hub** — 2nd-year lateral study companion · syllabus-mapped — `React · Vite · Tailwind CSS` — [repo](https://github.com/Tauseef666-ctrl/2nd-year-lateral) · [live](https://2nd-year-lateral.vercel.app)
-- **🎨 Portfolio** — interactive 3D developer portfolio — `Three.js · R3F` — [live](https://tauseef-khan.is-a.dev)
+- **🎨 Portfolio** — web, Android & desktop projects portfolio — `React 19 · TypeScript · Vite` — [repo](https://github.com/Tauseef666-ctrl/portfolio) · [live](https://tauseef-khan.is-a.dev)
 
 More live experiments → [EcoScore](https://economics-beta.vercel.app) · [Ninja Slice](https://fruitninja-by.netlify.app) · [CSE Prep](https://btech-prep.netlify.app)
 
